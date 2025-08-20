@@ -1,0 +1,8 @@
+{
+  "code-runner.executorMap": {
+    "typescript": "npx ts-node $fileName"
+  },
+  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "code-runner.runInTerminal": true,
+  "code-runner.saveFileBeforeRun": true
+}
